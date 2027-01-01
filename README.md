@@ -1,13 +1,13 @@
-# V-Helper — Lightweight Control Center for HP Victus
+# V-Helper — Lightweight OMEN Gaming Hub Alternative for HP Victus (G-Helper Style)
 
 [![.NET 10](https://img.shields.io/badge/.NET-10.0%20LTS-512BD4)](https://dotnet.microsoft.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2011%20x64-0078D6)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E)](LICENSE)
 [![Zero WinRing0](https://img.shields.io/badge/Driver-PawnIO%20(No%20WinRing0)-16A34A)]()
 
-> **A lightweight, open-source, G-Helper–inspired control utility for HP Victus laptops — replacing the heavy OMEN Gaming Hub with native HP BIOS WMI control, multi-layer EC safety protection, interactive fan curves, and minimal RAM footprint.**
+> **A lightweight, open-source OMEN Gaming Hub alternative (G-Helper for HP Victus) — featuring native HP BIOS WMI fan control, interactive custom fan curve, 30W/45W TDP profiles, MUX switch, 80% battery charge limit, display Hz switcher, and multi-layer EC safety with minimal RAM usage.**
 >
-> *HP Victus laptoplar için **G-Helper** esintili, hafif, açık kaynaklı Türkçe/İngilizce kontrol merkezi — ağır OMEN Gaming Hub yerine doğrudan HP BIOS WMI kontrolü, çok katmanlı EC güvenliği, sürüklenebilir fan eğrisi ve çok düşük RAM tüketimi.*
+> *HP Victus laptoplar için **OMEN Gaming Hub alternatifi**, **G-Helper** esintili, hafif ve açık kaynaklı Türkçe/İngilizce kontrol merkezi — doğrudan HP BIOS WMI fan kontrolü, sürüklenebilir özel fan eğrisi, %80 batarya şarj limiti, MUX, Hz geçişi, çok katmanlı EC güvenliği ve çok düşük RAM tüketimi.*
 
 ---
 
