@@ -13,6 +13,12 @@
 
 [English](#-features) • [Türkçe](#-türkçe-özet)
 
+<p align="center">
+  <img src="docs/screenshots/vhelper-main-curve.png" alt="V-Helper Performance Modes &amp; Interactive Fan Curve" width="44%" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/vhelper-hardware-controls.png" alt="V-Helper MUX, Refresh Rate, Battery Limit &amp; HP Services" width="44%" />
+</p>
+
 ---
 
 ## ⚠️ Hardware Compatibility & Safety Notice
