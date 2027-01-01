@@ -1,0 +1,119 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="App_Title">V-Helper</sys:String>
+    <sys:String x:Key="App_Subtitle">HP Victus Control Center</sys:String>
+    <sys:String x:Key="Btn_LangToggle">TR</sys:String>
+    <sys:String x:Key="Tooltip_LangToggle">Switch to Turkish</sys:String>
+    <sys:String x:Key="Tooltip_MinimizeToTray">Minimize to system tray</sys:String>
+
+    <!-- Tray -->
+    <sys:String x:Key="Tray_ShowHide">Show / Hide V-Helper</sys:String>
+    <sys:String x:Key="Tray_AutoFan">Fans: Auto (BIOS)</sys:String>
+    <sys:String x:Key="Tray_SwitchLanguage">Switch Language (TR / EN)</sys:String>
+    <sys:String x:Key="Tray_Exit">Exit</sys:String>
+
+    <!-- Telemetry Strip -->
+    <sys:String x:Key="Telemetry_Cpu">Ryzen 5</sys:String>
+    <sys:String x:Key="Telemetry_Gpu">RTX 4050</sys:String>
+    <sys:String x:Key="Telemetry_Fans">Fans (CPU / GPU)</sys:String>
+    <sys:String x:Key="Telemetry_Battery">Battery</sys:String>
+    <sys:String x:Key="Telemetry_Ac">AC</sys:String>
+    <sys:String x:Key="Telemetry_OnBattery">Bat</sys:String>
+
+    <!-- Performance Modes -->
+    <sys:String x:Key="Section_Performance">Performance Mode</sys:String>
+    <sys:String x:Key="Mode_ZeroRpm">Library</sys:String>
+    <sys:String x:Key="Mode_Quiet">Quiet</sys:String>
+    <sys:String x:Key="Mode_Balanced">Balanced</sys:String>
+    <sys:String x:Key="Mode_Performance">Performance</sys:String>
+    <sys:String x:Key="Fan_ZeroRpmActive">Library (&lt;50°C 0 RPM) • Watchdog Active</sys:String>
+    <sys:String x:Key="Fan_ZeroRpmWaiting">Library Standby (≥50°C → Auto)</sys:String>
+    <sys:String x:Key="Osd_ZeroRpmOn">Library Mode Active (&lt;50°C • 0 RPM)</sys:String>
+    <sys:String x:Key="Osd_ZeroRpmWake">≥50°C — Fans Resumed Automatically</sys:String>
+    <sys:String x:Key="Mode_Hint">Library/Quiet: 25W • Balanced: 30W limit • Performance: 45W + full RTX cTGP.</sys:String>
+
+    <!-- Safe Fan Control -->
+    <sys:String x:Key="Section_FanControl">Safe Fan Control</sys:String>
+    <sys:String x:Key="Fan_Auto">Auto (BIOS)</sys:String>
+    <sys:String x:Key="Fan_SafeManual">Fixed Manual</sys:String>
+    <sys:String x:Key="Fan_CustomCurve">Custom Curve</sys:String>
+    <sys:String x:Key="Fan_SafetyBadge">8BD4 Protected • No Max Fan</sys:String>
+    <sys:String x:Key="Fan_WatchdogOn">Watchdog Active</sys:String>
+    <sys:String x:Key="Fan_CurveActive">Custom Curve • Watchdog Active</sys:String>
+    <sys:String x:Key="Fan_SliderLimits">Min: 18 (1800 RPM) • Cap: 54 (5400 RPM) • BIOS 0x2F table (GPU +300 RPM, max 5400)</sys:String>
+    <sys:String x:Key="Fan_ApplyLevel">Apply</sys:String>
+    <sys:String x:Key="Fan_ApplyCurve">Apply Curve</sys:String>
+    <sys:String x:Key="Fan_ResetCurve">Reset</sys:String>
+    <sys:String x:Key="Fan_CurveTitle">Unified CPU &amp; GPU Fan Curve (Equal RPM / °C)</sys:String>
+    <sys:String x:Key="Fan_SnapToGrid">Snap to Grid</sys:String>
+    <sys:String x:Key="Fan_CurveHint">Drag nodes with mouse • CPU &amp; GPU spin at equal RPM (1800–5400 RPM).</sys:String>
+    <sys:String x:Key="Btn_FanCalibration">Dual-Fan Verify Test (CPU + GPU • 10s)</sys:String>
+    <sys:String x:Key="Fan_VerifyRequired">Run the 10s dual-fan test first: manual mode stays locked until BOTH CPU and GPU fans are verified responding.</sys:String>
+    <sys:String x:Key="Fan_VerifyPassed">Both CPU and GPU fans verified! Manual fan control unlocked.</sys:String>
+    <sys:String x:Key="Fan_VerifyFailed">Verification failed: GPU or CPU fan did not respond within 10s. Manual mode remains locked for safety.</sys:String>
+    <sys:String x:Key="Fan_LevelFormat">Target: {0} (CPU ~{1} / GPU ~{2} RPM)</sys:String>
+
+    <!-- Failsafe Messages -->
+    <sys:String x:Key="Failsafe_CpuHot">Thermal failsafe: CPU reached ≥ 85°C, reverted fans to Auto (BIOS).</sys:String>
+    <sys:String x:Key="Failsafe_GpuHot">Thermal failsafe: GPU reached ≥ 82°C, reverted fans to Auto (BIOS).</sys:String>
+    <sys:String x:Key="Failsafe_SensorLost">Sensor failsafe: CPU temp unreadable (&gt;5s), reverted fans to Auto.</sys:String>
+    <sys:String x:Key="Failsafe_Sleep">Sleep failsafe: Reverted fans to Auto (BIOS).</sys:String>
+    <sys:String x:Key="Failsafe_Shutdown">Session ending: Reverted fans to Auto.</sys:String>
+
+    <!-- GPU (MUX) & CPU -->
+    <sys:String x:Key="Section_GpuCpu">GPU Mode (MUX) &amp; CPU</sys:String>
+    <sys:String x:Key="Gpu_Hybrid">Hybrid</sys:String>
+    <sys:String x:Key="Gpu_Discrete">Discrete (RTX)</sys:String>
+    <sys:String x:Key="Gpu_MuxUnsupported">MUX WMI not exposed on this BIOS</sys:String>
+    <sys:String x:Key="Gpu_MuxConfirmTitle">Switch GPU Mode</sys:String>
+    <sys:String x:Key="Gpu_MuxConfirmText">Switching GPU (MUX) mode requires a Windows restart to take effect. Continue?</sys:String>
+    <sys:String x:Key="Gpu_MuxApplied">MUX mode saved! Restart Windows to apply.</sys:String>
+    <sys:String x:Key="Cpu_Boost">CPU Turbo Boost (Turning off lowers temps by 10–15°C)</sys:String>
+    <sys:String x:Key="Osd_BoostOn">CPU Turbo Boost: Enabled</sys:String>
+    <sys:String x:Key="Osd_BoostOff">CPU Turbo Boost: Disabled (Cool Mode)</sys:String>
+
+    <!-- Display & AC/DC Automation -->
+    <sys:String x:Key="Section_DisplayPower">Display Refresh Rate &amp; AC/Battery Automation</sys:String>
+    <sys:String x:Key="Chk_AutoAcDc">Auto AC / Battery Switch (Bat: 60Hz • Library • Boost Off)</sys:String>
+    <sys:String x:Key="Chk_TrayTempIcon">Show live CPU temperature in system tray icon</sys:String>
+    <sys:String x:Key="Osd_RefreshChanged">Display Refresh Rate: {0} Hz</sys:String>
+    <sys:String x:Key="Osd_AcProfileApplied">AC Mode: {0} Hz • Balanced • Boost On</sys:String>
+    <sys:String x:Key="Osd_BatteryProfileApplied">Battery Mode: {0} Hz • Library • Boost Off</sys:String>
+
+    <!-- Battery & Overlay -->
+    <sys:String x:Key="Section_BatteryOverlay">Battery &amp; Overlay</sys:String>
+    <sys:String x:Key="Battery_Limit80">Battery Charge Limit (80%)</sys:String>
+    <sys:String x:Key="Battery_StatusOff">Normal Charging</sys:String>
+    <sys:String x:Key="Battery_StatusArmed">80% Limit Active</sys:String>
+    <sys:String x:Key="Battery_StatusPaused">Paused at 80%</sys:String>
+    <sys:String x:Key="Battery_StatusAlert">80% Alert Mode</sys:String>
+    <sys:String x:Key="Battery_OsdPaused">Battery reached 80% — Charging paused</sys:String>
+    <sys:String x:Key="Battery_OsdAlert80">Battery reached 80% — You can unplug AC</sys:String>
+    <sys:String x:Key="Overlay_Osd">On-Screen Notifications (OSD)</sys:String>
+    <sys:String x:Key="Overlay_Hud">Live Corner Overlay (HUD)</sys:String>
+    <sys:String x:Key="Overlay_CornerTopRight">Top Right</sys:String>
+    <sys:String x:Key="Overlay_CornerTopLeft">Top Left</sys:String>
+    <sys:String x:Key="Overlay_CornerBottomLeft">Bottom Left</sys:String>
+    <sys:String x:Key="Overlay_CornerBottomRight">Bottom Right</sys:String>
+
+    <!-- HP Services -->
+    <sys:String x:Key="Section_HpServices">HP / OMEN Background Services</sys:String>
+    <sys:String x:Key="Services_Stop">Stop</sys:String>
+    <sys:String x:Key="Services_Start">Start</sys:String>
+    <sys:String x:Key="Services_StatusPrefix">Running HP services:</sys:String>
+    <sys:String x:Key="Services_OsdStopped">HP / OMEN services stopped</sys:String>
+    <sys:String x:Key="Services_OsdStarted">HP / OMEN services started</sys:String>
+
+    <!-- Diagnostics -->
+    <sys:String x:Key="Section_Diagnostics">Hardware Diagnostics</sys:String>
+    <sys:String x:Key="Btn_RunProbe">WMI Report</sys:String>
+    <sys:String x:Key="Probe_Running">Querying HP BIOS WMI...</sys:String>
+    <sys:String x:Key="Probe_SavedPrefix">Report saved:</sys:String>
+
+    <!-- Footer -->
+    <sys:String x:Key="Chk_StartWithWindows">Start with Windows</sys:String>
+    <sys:String x:Key="Footer_PhaseBadge">v1.0 • .NET 10</sys:String>
+    <sys:String x:Key="Btn_Quit">Quit</sys:String>
+</ResourceDictionary>

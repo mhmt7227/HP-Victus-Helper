@@ -1,0 +1,119 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="App_Title">V-Helper</sys:String>
+    <sys:String x:Key="App_Subtitle">HP Victus Kontrol Merkezi</sys:String>
+    <sys:String x:Key="Btn_LangToggle">EN</sys:String>
+    <sys:String x:Key="Tooltip_LangToggle">İngilizce'ye geç</sys:String>
+    <sys:String x:Key="Tooltip_MinimizeToTray">Sistem tepsisine küçült</sys:String>
+
+    <!-- Tray -->
+    <sys:String x:Key="Tray_ShowHide">V-Helper'ı Göster / Gizle</sys:String>
+    <sys:String x:Key="Tray_AutoFan">Fanlar: Otomatik (BIOS)</sys:String>
+    <sys:String x:Key="Tray_SwitchLanguage">Dili Değiştir (TR / EN)</sys:String>
+    <sys:String x:Key="Tray_Exit">Çıkış</sys:String>
+
+    <!-- Telemetry Strip -->
+    <sys:String x:Key="Telemetry_Cpu">Ryzen 5</sys:String>
+    <sys:String x:Key="Telemetry_Gpu">RTX 4050</sys:String>
+    <sys:String x:Key="Telemetry_Fans">Fan (CPU / GPU)</sys:String>
+    <sys:String x:Key="Telemetry_Battery">Pil</sys:String>
+    <sys:String x:Key="Telemetry_Ac">Priz</sys:String>
+    <sys:String x:Key="Telemetry_OnBattery">Pil</sys:String>
+
+    <!-- Performance Modes -->
+    <sys:String x:Key="Section_Performance">Performans Modu</sys:String>
+    <sys:String x:Key="Mode_ZeroRpm">Kütüphane</sys:String>
+    <sys:String x:Key="Mode_Quiet">Sessiz</sys:String>
+    <sys:String x:Key="Mode_Balanced">Dengeli</sys:String>
+    <sys:String x:Key="Mode_Performance">Performans</sys:String>
+    <sys:String x:Key="Fan_ZeroRpmActive">Kütüphane (&lt;50°C 0 RPM) • Bekçi Aktif</sys:String>
+    <sys:String x:Key="Fan_ZeroRpmWaiting">Kütüphane Beklemede (≥50°C → Oto)</sys:String>
+    <sys:String x:Key="Osd_ZeroRpmOn">Kütüphane Modu Aktif (&lt;50°C • 0 RPM)</sys:String>
+    <sys:String x:Key="Osd_ZeroRpmWake">≥50°C — Fanlar Otomatik Devreye Girdi</sys:String>
+    <sys:String x:Key="Mode_Hint">Kütüphane/Sessiz: 25W • Dengeli: 30W limit • Performans: 45W + RTX tam güç.</sys:String>
+
+    <!-- Safe Fan Control -->
+    <sys:String x:Key="Section_FanControl">Güvenli Fan Kontrolü</sys:String>
+    <sys:String x:Key="Fan_Auto">Otomatik</sys:String>
+    <sys:String x:Key="Fan_SafeManual">Sabit Manuel</sys:String>
+    <sys:String x:Key="Fan_CustomCurve">Özel Eğri</sys:String>
+    <sys:String x:Key="Fan_SafetyBadge">8BD4 Korumalı • Max Fan Yok</sys:String>
+    <sys:String x:Key="Fan_WatchdogOn">Bekçi Süreç Aktif</sys:String>
+    <sys:String x:Key="Fan_CurveActive">Özel Eğri Aktif • Bekçi Aktif</sys:String>
+    <sys:String x:Key="Fan_SliderLimits">Alt: 18 (1800 RPM) • Üst: 54 (5400 RPM) • BIOS 0x2F tablosu (GPU +300 RPM, maks 5400)</sys:String>
+    <sys:String x:Key="Fan_ApplyLevel">Uygula</sys:String>
+    <sys:String x:Key="Fan_ApplyCurve">Eğriyi Uygula</sys:String>
+    <sys:String x:Key="Fan_ResetCurve">Sıfırla</sys:String>
+    <sys:String x:Key="Fan_CurveTitle">CPU &amp; GPU Birleşik Fan Eğrisi (Eşit RPM / °C)</sys:String>
+    <sys:String x:Key="Fan_SnapToGrid">Izgaraya Yapıştır</sys:String>
+    <sys:String x:Key="Fan_CurveHint">Noktaları fareyle sürükle • CPU ve GPU eşit RPM'de döner (1800–5400 RPM).</sys:String>
+    <sys:String x:Key="Btn_FanCalibration">Çift Fan Doğrulama Testi (CPU + GPU • 10 sn)</sys:String>
+    <sys:String x:Key="Fan_VerifyRequired">Önce çift fan doğrulama testini çalıştır: CPU ve GPU fanlarının ikisinin de komuta uyduğu doğrulanmadan manuel mod açılmaz.</sys:String>
+    <sys:String x:Key="Fan_VerifyPassed">Çift fan doğrulandı (CPU + GPU)! Manuel fan kontrolü açıldı.</sys:String>
+    <sys:String x:Key="Fan_VerifyFailed">Doğrulama başarısız: GPU veya CPU fanı 10 sn içinde tepki vermedi. Manuel mod güvenlik için kilitli kaldı.</sys:String>
+    <sys:String x:Key="Fan_LevelFormat">Hedef: {0} (CPU ~{1} / GPU ~{2} RPM)</sys:String>
+
+    <!-- Failsafe Messages -->
+    <sys:String x:Key="Failsafe_CpuHot">Sıcaklık koruması: CPU ≥ 85°C oldu, fanlar Otomatik (BIOS) moda alındı.</sys:String>
+    <sys:String x:Key="Failsafe_GpuHot">Sıcaklık koruması: GPU ≥ 82°C oldu, fanlar Otomatik (BIOS) moda alındı.</sys:String>
+    <sys:String x:Key="Failsafe_SensorLost">Sensör koruması: CPU sıcaklığı okunamadı (&gt;5 sn), fanlar Otomatik moda alındı.</sys:String>
+    <sys:String x:Key="Failsafe_Sleep">Uyku koruması: Fanlar Otomatik (BIOS) moda alındı.</sys:String>
+    <sys:String x:Key="Failsafe_Shutdown">Oturum kapanışı: Fanlar Otomatik moda alındı.</sys:String>
+
+    <!-- GPU (MUX) & CPU -->
+    <sys:String x:Key="Section_GpuCpu">Ekran Kartı (MUX) &amp; İşlemci</sys:String>
+    <sys:String x:Key="Gpu_Hybrid">Hibrit</sys:String>
+    <sys:String x:Key="Gpu_Discrete">Harici (RTX)</sys:String>
+    <sys:String x:Key="Gpu_MuxUnsupported">MUX WMI bu BIOS'ta algılanmadı</sys:String>
+    <sys:String x:Key="Gpu_MuxConfirmTitle">Ekran Kartı Modunu Değiştir</sys:String>
+    <sys:String x:Key="Gpu_MuxConfirmText">Ekran kartı (MUX) modu değişikliği için bilgisayarın yeniden başlatılması gerekir. Devam etmek istiyor musun?</sys:String>
+    <sys:String x:Key="Gpu_MuxApplied">MUX modu kaydedildi! Etkinleşmesi için bilgisayarı yeniden başlat.</sys:String>
+    <sys:String x:Key="Cpu_Boost">CPU Turbo Boost (Kapatmak sıcaklığı 10–15°C düşürür)</sys:String>
+    <sys:String x:Key="Osd_BoostOn">CPU Turbo Boost: Açık</sys:String>
+    <sys:String x:Key="Osd_BoostOff">CPU Turbo Boost: Kapalı (Serin Mod)</sys:String>
+
+    <!-- Display & AC/DC Automation -->
+    <sys:String x:Key="Section_DisplayPower">Ekran Yenileme Hızı &amp; Priz/Pil Otomasyonu</sys:String>
+    <sys:String x:Key="Chk_AutoAcDc">Priz / Pil Otomasyonu (Pil: 60Hz • Kütüphane • Boost Kapalı)</sys:String>
+    <sys:String x:Key="Chk_TrayTempIcon">Tepsi ikonunda canlı CPU sıcaklığını göster</sys:String>
+    <sys:String x:Key="Osd_RefreshChanged">Ekran Yenileme Hızı: {0} Hz</sys:String>
+    <sys:String x:Key="Osd_AcProfileApplied">Priz Modu: {0} Hz • Dengeli • Boost Açık</sys:String>
+    <sys:String x:Key="Osd_BatteryProfileApplied">Pil Modu: {0} Hz • Kütüphane • Boost Kapalı</sys:String>
+
+    <!-- Battery & Overlay -->
+    <sys:String x:Key="Section_BatteryOverlay">Batarya &amp; Yer Paylaşımı</sys:String>
+    <sys:String x:Key="Battery_Limit80">Batarya Şarj Limiti (%80)</sys:String>
+    <sys:String x:Key="Battery_StatusOff">Normal Şarj</sys:String>
+    <sys:String x:Key="Battery_StatusArmed">%80 Limiti Aktif</sys:String>
+    <sys:String x:Key="Battery_StatusPaused">%80'de Duraklatıldı</sys:String>
+    <sys:String x:Key="Battery_StatusAlert">%80 Uyarı Modu</sys:String>
+    <sys:String x:Key="Battery_OsdPaused">Pil %80'e ulaştı — Şarj duraklatıldı</sys:String>
+    <sys:String x:Key="Battery_OsdAlert80">Pil %80'e ulaştı — Şarjı çıkarabilirsin</sys:String>
+    <sys:String x:Key="Overlay_Osd">Hızlı Bildirim (OSD)</sys:String>
+    <sys:String x:Key="Overlay_Hud">Canlı Köşe Paneli (HUD)</sys:String>
+    <sys:String x:Key="Overlay_CornerTopRight">Sağ Üst</sys:String>
+    <sys:String x:Key="Overlay_CornerTopLeft">Sol Üst</sys:String>
+    <sys:String x:Key="Overlay_CornerBottomLeft">Sol Alt</sys:String>
+    <sys:String x:Key="Overlay_CornerBottomRight">Sağ Alt</sys:String>
+
+    <!-- HP Services -->
+    <sys:String x:Key="Section_HpServices">HP / OMEN Arka Plan Servisleri</sys:String>
+    <sys:String x:Key="Services_Stop">Durdur</sys:String>
+    <sys:String x:Key="Services_Start">Başlat</sys:String>
+    <sys:String x:Key="Services_StatusPrefix">Aktif HP servisi:</sys:String>
+    <sys:String x:Key="Services_OsdStopped">HP / OMEN servisleri durduruldu</sys:String>
+    <sys:String x:Key="Services_OsdStarted">HP / OMEN servisleri başlatıldı</sys:String>
+
+    <!-- Diagnostics -->
+    <sys:String x:Key="Section_Diagnostics">Donanım Tanılama</sys:String>
+    <sys:String x:Key="Btn_RunProbe">WMI Raporu</sys:String>
+    <sys:String x:Key="Probe_Running">HP BIOS WMI sorgulanıyor...</sys:String>
+    <sys:String x:Key="Probe_SavedPrefix">Rapor kaydedildi:</sys:String>
+
+    <!-- Footer -->
+    <sys:String x:Key="Chk_StartWithWindows">Windows ile Başlat</sys:String>
+    <sys:String x:Key="Footer_PhaseBadge">v1.0 • .NET 10</sys:String>
+    <sys:String x:Key="Btn_Quit">Çıkış</sys:String>
+</ResourceDictionary>

@@ -1,0 +1,24 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+publish/
+out/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+# Local hardware diagnostic reports (machine-specific)
+wmi_probe_report.txt
+fan_calibration_report.txt
+*_report.txt
+
+# Archives & OS clutter
+*.zip
+*.7z
+Thumbs.db
+Desktop.ini
+.DS_Store
